@@ -1,0 +1,30 @@
+aid: trustist-com
+name: Trustist
+description: 'Trustist is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/trustist-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://trustist.com/
+- type: Documentation
+  url: https://docs.trustist.com/
+x-submission-notes: 'OWNER SUBMISSION (bot check not completed; the APIs are real). One provider: 1) Ecommerce
+  API, Pay by Bank and card payments, Hawk credentials: https://api.trustistecommerce.com/docs, OpenAPI
+  https://api.trustistecommerce.com/swagger/v1/swagger.json, sandbox https://api.trustistecommerce.com/docs/testing.
+  2) Reviews API v2, partners only, OAuth 2.0 client credentials: https://docs.trustist.com/docs/partners/reviews-api-v2/.'
+x-submission-probe: 'probed 2026-12-28: site and docs 200; OpenAPI 3.0.1, 53 paths'
